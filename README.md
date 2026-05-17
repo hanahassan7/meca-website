@@ -53,8 +53,3 @@ MECA Website is a comprehensive internal operations system designed to digitize 
 | **Hosting** | Hostinger (Production) |
 
 ---
-
-
-## 📄 License
-
-This project is proprietary software built for MECA Egypt.
